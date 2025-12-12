@@ -1,0 +1,7 @@
+{
+  "name": "Magic Christmas Tree",
+  "description": "A magical Christmas tree that responds to your hand gestures using Gemini Vision. Cross your arms to launch fireworks, and make a fist to restore the peaceful gift scene.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
